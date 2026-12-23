@@ -3,7 +3,7 @@
 
 package:
   name: r-ff
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0a2ef8bcdd47c3134e30ade80d07d078dc18d20e3c658b7ee1d7bda35ab333a8
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
